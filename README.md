@@ -58,7 +58,6 @@ The following public standalone repositories are now consolidated here and can b
 - `University-Project`
 - `Semester-Assignment-Summer-26`
 - `Introduction-to-Industry-4.0`
-- `Data-Structure`
 - `C__/Uni problam` (moved into `Lab-Basics/` and removed from `C__`)
 
 > Private CIS115 coursework (`C-Assignment-02_SP-`, `C_Evaluation-1-SP`) remains private in its own repositories to preserve visibility settings.
